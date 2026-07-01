@@ -15,4 +15,4 @@ new_msg(ii,:)=rs_rrscode(in_msg(ii,:),all_code_msg,all_msg);
 end
 new_msg
 num_same=same(msg,new_msg);
-num=num_same/15
+num=num_same/152
